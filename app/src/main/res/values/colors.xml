@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your existing colors -->
+    <color name="bottom_sheet_background">#EEEEEE</color> <!-- Example, use your actual color -->
+    <color name="semi_transparent">#80000000</color> <!-- Example, use your actual color -->
+
+    <!-- ADD THESE NEW COLORS -->
+    <color name="tflite_color_primary">#FFA800</color>
+    <color name="tflite_color_primary_dark">#FF6F00</color>
+    <color name="tflite_color_accent">#425066</color>
+
+</resources>
